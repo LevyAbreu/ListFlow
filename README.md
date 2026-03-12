@@ -4,7 +4,7 @@
 
 **ListFlow** é um sistema inteligente de **gestão de listas de compras e controle financeiro pessoal**. Projetado para transformar a experiência de ida ao mercado em um processo organizado e estratégico, permitindo o acompanhamento de gastos em tempo real, análise de hábitos de consumo e monitoramento de economia através de relatórios detalhados.
 
-**Acesse aqui:** [ListFlow App](https://www.google.com/search?q=https://listflow-app.vercel.app)
+**Acesse aqui:** [ListFlow App](https://list-flow.vercel.app)
 
 ---
 
@@ -33,7 +33,7 @@
 <img src="./app//src/images/screenshot_dashboard.png" width="600" alt="Preview da tela de detalhes da lista"/>
 <h3>Relatório financeiro</h3>
 <img src="./app//src/images/screenshot_reports.png" width="600" alt="Preview da tela de detalhes da lista"/>
-
+</div>
 
 ---
 

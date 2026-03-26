@@ -1,7 +1,7 @@
 "use client";
 
 import { X } from "lucide-react";
-import { categoriasPredefinidas } from "../data/mockdata";
+import { categoriasPredefinidas } from "../../data/mockdata";
 
 interface NovaListaModalProps {
   isOpen: boolean;

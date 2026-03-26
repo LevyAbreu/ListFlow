@@ -18,7 +18,7 @@ export default function HeaderDetalhes({ nome, tipo, totalItens, progresso }: He
         <div className="flex items-center gap-3 md:gap-4 overflow-hidden">
           {/* Botão Voltar: Ajustado para ser mais compacto no mobile */}
           <Link 
-            href="/" 
+            href="/screens/dashboard" 
             className="p-2 md:p-2.5 bg-secondary md:bg-transparent hover:bg-secondary rounded-xl text-text-muted transition-all border border-border md:border-transparent hover:border-border shrink-0"
           >
             <ChevronLeft size={20} className="md:w-[22px]" />
